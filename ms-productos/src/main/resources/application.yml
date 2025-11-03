@@ -1,0 +1,11 @@
+spring:
+  application:
+    # El nombre del servicio [cite: 801, 802]
+    name: ms-productos
+  profiles:
+    # El perfil activo
+    active: dev
+
+  # La nueva sintaxis de importación [cite: 811, 812]
+  config:
+    import: "configserver:http://localhost:8888"

@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ms-pedidos
+  profiles:
+    active: dev
+
+  # --- La sintaxis nueva para conectarse al Config Server ---
+  config:
+    import: "configserver:http://localhost:8888"
